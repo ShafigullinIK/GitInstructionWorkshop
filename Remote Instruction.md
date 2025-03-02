@@ -42,5 +42,4 @@ git remote add gitlab https://gitlab.com/username/repository.git
 
     git push github main
      или
-
     git push gitlab main
