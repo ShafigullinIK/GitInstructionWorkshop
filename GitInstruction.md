@@ -50,7 +50,13 @@ git branch -M main – переименование текущей ветки (�
 git remote -v – просмотр списка настроенных удаленных репозиториев с их URL
 
 ### Исправление ошибок commit
-Error updating changes: detected dubious ownership in repository at 'C:/Users/Mike/IdeaProjects/GitInstructionWorkshop' 'C:/Users/Mike/IdeaProjects/GitInstructionWorkshop' is owned by: BUILTIN/�������������� (S-1-5-32-544) but the current user is: MIKE-NOTE/Mike (S-1-5-21-2938237859-2747065999-3194130738-1001) To add an exception for this directory, call:  git config --global --add safe.directory C:/Users/Mike/IdeaProjects/GitInstructionWorkshop
+Error updating changes: detected dubious ownership in repository at 
+'C:/Users/Mike/IdeaProjects/GitInstructionWorkshop' 
+'C:/Users/Mike/IdeaProjects/GitInstructionWorkshop' 
+is owned by: BUILTIN/�������������� (S-1-5-32-544) but the current user is: 
+MIKE-NOTE/Mike (S-1-5-21-2938237859-2747065999-3194130738-1001) 
+To add an exception for this directory, call:  
+git config --global --add safe.directory C:/Users/Mike/IdeaProjects/GitInstructionWorkshop
 
 
 ## Совместная работа над проектом (fork, pull request)
